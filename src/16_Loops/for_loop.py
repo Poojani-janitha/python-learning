@@ -8,6 +8,8 @@ for x in range(10):
     print(x, end=" ")
 print("\n")
 
+
+
 # --- Example 2: Range with custom Start and Stop (1 to 10) ---
 # Note: The stop value is exclusive.
 print("--- Counting from 1 to 10 ---")
